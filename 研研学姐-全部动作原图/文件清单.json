@@ -1,0 +1,959 @@
+{
+  "originals": [
+    {
+      "archive_path": "00_角色参考/全身参考.png",
+      "source_path": "production-v2/references/canonical-base.png",
+      "bytes": 1372375,
+      "sha256": "2916c1c3866708733cd23b12c150984e6c9c7efd78faa253bfff8f1645e05758",
+      "size": [
+        1241,
+        1267
+      ]
+    },
+    {
+      "archive_path": "01_待机_呼吸眨眼/原始动作条/idle-a.png",
+      "source_path": "production-v2/decoded/parts/idle-a.png",
+      "bytes": 1810663,
+      "sha256": "dfa86ed809373d12b57b1bbd4a37df4547f8983773ef5b95c734f83fb09e90b7",
+      "size": [
+        2172,
+        724
+      ]
+    },
+    {
+      "archive_path": "01_待机_呼吸眨眼/原始动作条/idle-b.png",
+      "source_path": "production-v2/decoded/parts/idle-b.png",
+      "bytes": 1827120,
+      "sha256": "13d5ed2f6d22d08150c1bb604d889fee68ba390a6919765dc2c0eeab519d9387",
+      "size": [
+        2172,
+        724
+      ]
+    },
+    {
+      "archive_path": "02_向右移动/原始动作条/right-a.png",
+      "source_path": "production-v2/decoded/parts/right-a.png",
+      "bytes": 1774302,
+      "sha256": "ef132e5fc966f9b0551c48b4cb1f6e0a3f09abd7bf82a1ef5bcb7ea5ddabf5b5",
+      "size": [
+        2012,
+        782
+      ]
+    },
+    {
+      "archive_path": "02_向右移动/原始动作条/right-b.png",
+      "source_path": "production-v2/decoded/parts/right-b.png",
+      "bytes": 1781288,
+      "sha256": "89a11941f4759fa170f1c747805a78d8bfa80d31234a36f8b12b5bf0f20b03ba",
+      "size": [
+        2011,
+        782
+      ]
+    },
+    {
+      "archive_path": "03_向左移动/原始动作条/left-a.png",
+      "source_path": "production-v2/decoded/parts/left-a.png",
+      "bytes": 1733448,
+      "sha256": "26729cd4312fdf0cc0da67678b7f6813d901a2475db750a538e201b5e23deed3",
+      "size": [
+        1983,
+        793
+      ]
+    },
+    {
+      "archive_path": "03_向左移动/原始动作条/left-b.png",
+      "source_path": "production-v2/decoded/parts/left-b.png",
+      "bytes": 1738285,
+      "sha256": "d5364c68d26765c3a26d112bbbb96c92d6c5961d39486afd77f65e78e0594867",
+      "size": [
+        1983,
+        793
+      ]
+    },
+    {
+      "archive_path": "04_挥手/原始动作条/waving.png",
+      "source_path": "production-v2/decoded/parts/waving.png",
+      "bytes": 1854775,
+      "sha256": "441df58bbfb9252fcb0b63a62d222af503ed8d01639f2ee42be4a7ade729eb29",
+      "size": [
+        2172,
+        724
+      ]
+    },
+    {
+      "archive_path": "05_跳跃/原始动作条/jumping.png",
+      "source_path": "production-v2/decoded/parts/jumping.png",
+      "bytes": 1873863,
+      "sha256": "f32fe08b9bc30fe9aa0a38c73a0c4438f34a255749926121d37cd21c79f87f92",
+      "size": [
+        2172,
+        724
+      ]
+    },
+    {
+      "archive_path": "06_生气_受阻反应/原始动作条/angry-a.png",
+      "source_path": "production-v2/decoded/parts/angry-a.png",
+      "bytes": 1969639,
+      "sha256": "0b45178380d60d911a90de7153a090344b0ef7687dfcb666a6493aaa83a12e97",
+      "size": [
+        2172,
+        724
+      ]
+    },
+    {
+      "archive_path": "06_生气_受阻反应/原始动作条/angry-b.png",
+      "source_path": "production-v2/decoded/parts/angry-b.png",
+      "bytes": 1955210,
+      "sha256": "6854f38d93bf447b7cb0adf938c9b68d90d7f90eea754733ac79ec043847d7ef",
+      "size": [
+        2172,
+        724
+      ]
+    },
+    {
+      "archive_path": "07_等待输入/原始动作条/waiting-a.png",
+      "source_path": "production-v2/decoded/parts/waiting-a.png",
+      "bytes": 1783378,
+      "sha256": "2e754a7e4ea224aa3c6913c68e1007c39c3bbb138bfc4c013822ade8361e0bfa",
+      "size": [
+        1983,
+        793
+      ]
+    },
+    {
+      "archive_path": "07_等待输入/原始动作条/waiting-b.png",
+      "source_path": "production-v2/decoded/parts/waiting-b.png",
+      "bytes": 1785324,
+      "sha256": "c6105c54b7f72d603328f927aa8c87b4993bc1aa578badbf8a33503099171a16",
+      "size": [
+        1983,
+        793
+      ]
+    },
+    {
+      "archive_path": "08_思考工作/原始动作条/working-a.png",
+      "source_path": "production-v2/decoded/parts/working-a.png",
+      "bytes": 1883315,
+      "sha256": "cd2104c60ad6d65f400e6611a3d1badfce05b0aee8045438fb34349966c5b569",
+      "size": [
+        2172,
+        724
+      ]
+    },
+    {
+      "archive_path": "08_思考工作/原始动作条/working-b.png",
+      "source_path": "production-v2/decoded/parts/working-b.png",
+      "bytes": 1895111,
+      "sha256": "5538e518a4db25a9ab96bb3e9ee38bd916f8127f73e0c482948188a77488aa40",
+      "size": [
+        2172,
+        724
+      ]
+    },
+    {
+      "archive_path": "09_检查/原始动作条/review-a.png",
+      "source_path": "production-v2/decoded/parts/review-a.png",
+      "bytes": 1809269,
+      "sha256": "d87f60d184d6c56ef5105d529e1110f892a5270d95f0541c74a7e87717ab34db",
+      "size": [
+        2048,
+        768
+      ]
+    },
+    {
+      "archive_path": "09_检查/原始动作条/review-b.png",
+      "source_path": "production-v2/decoded/parts/review-b.png",
+      "bytes": 1806102,
+      "sha256": "ffa3a6499f3898814967aa6399cd08372cb4d4b42a7a6ca60b1eb5658390d369",
+      "size": [
+        2048,
+        768
+      ]
+    },
+    {
+      "archive_path": "10_视线跟随_上至右下/原始动作条/look9-a.png",
+      "source_path": "production-v2/decoded/parts/look9-a.png",
+      "bytes": 1810658,
+      "sha256": "9ab46ede184fb4a7e69c491bfdc81eb66c6156265eb7006b1131d5b7f4454e8a",
+      "size": [
+        2172,
+        724
+      ]
+    },
+    {
+      "archive_path": "10_视线跟随_上至右下/原始动作条/look9-b.png",
+      "source_path": "production-v2/decoded/parts/look9-b.png",
+      "bytes": 1771592,
+      "sha256": "af88c4e96eff1609875b0d393430adbb41cf324ece9171beba85bde899f2db5b",
+      "size": [
+        2172,
+        724
+      ]
+    },
+    {
+      "archive_path": "11_视线跟随_下至左上/原始动作条/look10-a.png",
+      "source_path": "production-v2/decoded/parts/look10-a.png",
+      "bytes": 1735390,
+      "sha256": "d95412d7067ee4e0fe6867819a12330f8e36c4aaf2ac323afcc05d33b76b7978",
+      "size": [
+        2172,
+        724
+      ]
+    },
+    {
+      "archive_path": "11_视线跟随_下至左上/原始动作条/look10-b.png",
+      "source_path": "production-v2/decoded/parts/look10-b.png",
+      "bytes": 1889982,
+      "sha256": "61c7d3c9fc7a2189895fa3472fbc71d0bf342f7012b2381427dbb40338876f49",
+      "size": [
+        2172,
+        724
+      ]
+    },
+    {
+      "archive_path": "12_四向视线参考/四向参考原图.png",
+      "source_path": "production-v2/decoded/look-cardinals.png",
+      "bytes": 1931667,
+      "sha256": "fa0b69419ed1ad828c06ba95afe41523b2d00f6597bfd883de3bf187ceada6e8",
+      "size": [
+        2172,
+        724
+      ]
+    }
+  ],
+  "transparent_frames": [
+    {
+      "archive_path": "01_待机_呼吸眨眼/透明逐帧/01.png",
+      "source_path": "production-v2/qa/final-frames/idle/00.png",
+      "bytes": 44604,
+      "sha256": "39dd7f457f5b35ceac491f250ac9a4a0784d6d76198dd43586abb0fec260d10f",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "01_待机_呼吸眨眼/透明逐帧/02.png",
+      "source_path": "production-v2/qa/final-frames/idle/01.png",
+      "bytes": 44024,
+      "sha256": "eb4e09ff5230ac9cf01df461a0619a33add27b82121e6185724685fb28442ab8",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "01_待机_呼吸眨眼/透明逐帧/03.png",
+      "source_path": "production-v2/qa/final-frames/idle/02.png",
+      "bytes": 44146,
+      "sha256": "9897aaf587f04b71b42cbf78c652c3d3c5cd1140627eaa84b1722dd22b15b8f1",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "01_待机_呼吸眨眼/透明逐帧/04.png",
+      "source_path": "production-v2/qa/final-frames/idle/03.png",
+      "bytes": 44077,
+      "sha256": "f7e5efd01b3b8b6f9345b02899ecebb223a68390c79ef09a4148e7b4ca8c1bae",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "01_待机_呼吸眨眼/透明逐帧/05.png",
+      "source_path": "production-v2/qa/final-frames/idle/04.png",
+      "bytes": 43947,
+      "sha256": "f480fb9d0636082770eb45f6b7c321c61f66f0832d8519b09d382ecc0c4b33e2",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "01_待机_呼吸眨眼/透明逐帧/06.png",
+      "source_path": "production-v2/qa/final-frames/idle/05.png",
+      "bytes": 44026,
+      "sha256": "68aa444995b5f340acced277a03b29f3b4bd4a4fd10d57d93bc650519f63ee23",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "02_向右移动/透明逐帧/01.png",
+      "source_path": "production-v2/qa/final-frames/running-right/00.png",
+      "bytes": 42382,
+      "sha256": "3d87221eba27d2f1707a3e5887edf774ec729de1f53935123f9cc330d8f809ee",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "02_向右移动/透明逐帧/02.png",
+      "source_path": "production-v2/qa/final-frames/running-right/01.png",
+      "bytes": 41354,
+      "sha256": "797b247c72add410fdec78865bfd4e71129c6807980c6be60cf775b43e3f71f4",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "02_向右移动/透明逐帧/03.png",
+      "source_path": "production-v2/qa/final-frames/running-right/02.png",
+      "bytes": 41070,
+      "sha256": "80414777e28b9abc2695cd1d9b7368ef0a15af2fc529fdfdb3adda06522ce18d",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "02_向右移动/透明逐帧/04.png",
+      "source_path": "production-v2/qa/final-frames/running-right/03.png",
+      "bytes": 41629,
+      "sha256": "448bca8c2b32aadf1b05a4026b759c3746b3f1068ff912bb3eb92011e15dc015",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "02_向右移动/透明逐帧/05.png",
+      "source_path": "production-v2/qa/final-frames/running-right/04.png",
+      "bytes": 41914,
+      "sha256": "ee5318e878138d636b00472ce730d8b82d6f5e781109a2164b5e6bea5cd29829",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "02_向右移动/透明逐帧/06.png",
+      "source_path": "production-v2/qa/final-frames/running-right/05.png",
+      "bytes": 41190,
+      "sha256": "cbb82c59fe5d59d162899d6c9144d5d714b7cda2fdf6e34b982c383d18865dfa",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "02_向右移动/透明逐帧/07.png",
+      "source_path": "production-v2/qa/final-frames/running-right/06.png",
+      "bytes": 41078,
+      "sha256": "b741cff32f6dd51d8e0b8cdcb2305f0bbdb5370cd5d4a2fe0810f32d79dcb262",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "02_向右移动/透明逐帧/08.png",
+      "source_path": "production-v2/qa/final-frames/running-right/07.png",
+      "bytes": 41680,
+      "sha256": "c23254e9d79b651e72d2154b96153144eb452dbf764480ad3ce6b71a154d04b9",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "03_向左移动/透明逐帧/01.png",
+      "source_path": "production-v2/qa/final-frames/running-left/00.png",
+      "bytes": 39287,
+      "sha256": "472ec9ef1b5e872269535f847f48aa263ecec7988616f9125b1ef94a00ee72bf",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "03_向左移动/透明逐帧/02.png",
+      "source_path": "production-v2/qa/final-frames/running-left/01.png",
+      "bytes": 39068,
+      "sha256": "9eb8d349fbd2122a45a4a42aced2833bc2d3c65fb44c86c0124d19b2a0fc4401",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "03_向左移动/透明逐帧/03.png",
+      "source_path": "production-v2/qa/final-frames/running-left/02.png",
+      "bytes": 39054,
+      "sha256": "738fb7eefffa0c301c926108b2b6d228732cc11927bc4cda2ba401bd0e910510",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "03_向左移动/透明逐帧/04.png",
+      "source_path": "production-v2/qa/final-frames/running-left/03.png",
+      "bytes": 38844,
+      "sha256": "2e5817a2c6d258221b21127591a66ae5d9fdd28f805e6e49239b2bad358af2f4",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "03_向左移动/透明逐帧/05.png",
+      "source_path": "production-v2/qa/final-frames/running-left/04.png",
+      "bytes": 39746,
+      "sha256": "70fe71b0c63cb4f1ebc28069f3906a5c6931a1d88b241dbbf1228f8cc582af14",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "03_向左移动/透明逐帧/06.png",
+      "source_path": "production-v2/qa/final-frames/running-left/05.png",
+      "bytes": 38729,
+      "sha256": "95bc8097363fc757fbb9153857626a3bb458789663030f855536f6f056c61fc8",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "03_向左移动/透明逐帧/07.png",
+      "source_path": "production-v2/qa/final-frames/running-left/06.png",
+      "bytes": 38395,
+      "sha256": "5c8b2c277f73a1e62731b0dd75f03508268997731336fc4d3a818d0205a34308",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "03_向左移动/透明逐帧/08.png",
+      "source_path": "production-v2/qa/final-frames/running-left/07.png",
+      "bytes": 38611,
+      "sha256": "16a58ec51c2c06b0c163f885c8bba2530dddbc2dd59d6002bde99717b03e3c7a",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "04_挥手/透明逐帧/01.png",
+      "source_path": "production-v2/qa/final-frames/waving/00.png",
+      "bytes": 44458,
+      "sha256": "6ef75f53915411dc82bf07a7a555dbf79f7e8170f719d16ba524dfadf62f6dc6",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "04_挥手/透明逐帧/02.png",
+      "source_path": "production-v2/qa/final-frames/waving/01.png",
+      "bytes": 43738,
+      "sha256": "8012bd8bc0289dd315af26e309bcbc92ae2218afef3fa0bced8b766a3c2873c3",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "04_挥手/透明逐帧/03.png",
+      "source_path": "production-v2/qa/final-frames/waving/02.png",
+      "bytes": 43606,
+      "sha256": "b56768f7c9a0a7325f61d980128d18a9bc576075a251f29202eb607a686de0cd",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "04_挥手/透明逐帧/04.png",
+      "source_path": "production-v2/qa/final-frames/waving/03.png",
+      "bytes": 44254,
+      "sha256": "d662ff1e199795ec9752ee35c3a70e1b9a8c203b4463f9f2e50d331e1c5fc48c",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "05_跳跃/透明逐帧/01.png",
+      "source_path": "production-v2/qa/final-frames/jumping/00.png",
+      "bytes": 43027,
+      "sha256": "3652f1d5408796277035297aa1d05ebfae068d6e1615c8f62e4dcd9eb2465653",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "05_跳跃/透明逐帧/02.png",
+      "source_path": "production-v2/qa/final-frames/jumping/01.png",
+      "bytes": 45174,
+      "sha256": "95113953efc3270c8f87edd218ab1d41cf5ee0e2f86afe0b930eaf368e43f0d2",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "05_跳跃/透明逐帧/03.png",
+      "source_path": "production-v2/qa/final-frames/jumping/02.png",
+      "bytes": 44611,
+      "sha256": "f9b0e0f38b6ea4e71774ddf7d5e7478a6e9c067b8d516bb58763d25c5d270c1f",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "05_跳跃/透明逐帧/04.png",
+      "source_path": "production-v2/qa/final-frames/jumping/03.png",
+      "bytes": 44595,
+      "sha256": "fd26441e5d409c917891491d6cb4f9f5162479643913bb497eb87adb3aa8a98e",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "05_跳跃/透明逐帧/05.png",
+      "source_path": "production-v2/qa/final-frames/jumping/04.png",
+      "bytes": 43155,
+      "sha256": "da75f64d48b7d574168619759405cf4115fa93e9005ed06fc661e2bcc4266e9d",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "06_生气_受阻反应/透明逐帧/01.png",
+      "source_path": "production-v2/qa/final-frames/failed/00.png",
+      "bytes": 45610,
+      "sha256": "c9b9ab146d603c68500a18fb923304866f1ba551416bfb7cd83ab8d9e515807c",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "06_生气_受阻反应/透明逐帧/02.png",
+      "source_path": "production-v2/qa/final-frames/failed/01.png",
+      "bytes": 44136,
+      "sha256": "9b24ea2dac238153dc56cb8613fd1fd080894533a6873c6c544d6413bc62de95",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "06_生气_受阻反应/透明逐帧/03.png",
+      "source_path": "production-v2/qa/final-frames/failed/02.png",
+      "bytes": 43467,
+      "sha256": "7629153841f9e6c06ceebbe85d709e5dfa9c3ae52f98579313a0c2cca48789ca",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "06_生气_受阻反应/透明逐帧/04.png",
+      "source_path": "production-v2/qa/final-frames/failed/03.png",
+      "bytes": 43308,
+      "sha256": "6f1053fbc159e6a0c56f75b7e4a916c0eb3a92291e32311870af8b1c57edd678",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "06_生气_受阻反应/透明逐帧/05.png",
+      "source_path": "production-v2/qa/final-frames/failed/04.png",
+      "bytes": 43763,
+      "sha256": "8406193967e9c57e7e7a940f1edf49c20d9d282b6f62b1ef7797a90c5ee13b6e",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "06_生气_受阻反应/透明逐帧/06.png",
+      "source_path": "production-v2/qa/final-frames/failed/05.png",
+      "bytes": 42289,
+      "sha256": "ab7df55a9ab89f227a0c17877b71da4f9824937f5c81bfceb0277c0c074a278a",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "06_生气_受阻反应/透明逐帧/07.png",
+      "source_path": "production-v2/qa/final-frames/failed/06.png",
+      "bytes": 44194,
+      "sha256": "065a6da228580ad732b626802a532d7c7ddd3f5ccbd4eed3562a50b6ec6b3c32",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "06_生气_受阻反应/透明逐帧/08.png",
+      "source_path": "production-v2/qa/final-frames/failed/07.png",
+      "bytes": 43652,
+      "sha256": "4c7d03f6b736634fe661657238b85f7f58645bf7a9fedaa56522ca3240988e0e",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "07_等待输入/透明逐帧/01.png",
+      "source_path": "production-v2/qa/final-frames/waiting/00.png",
+      "bytes": 42621,
+      "sha256": "0686a22425468988dea325c428e3ac2653bfc3e2d1da11ff2169f823c987c77b",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "07_等待输入/透明逐帧/02.png",
+      "source_path": "production-v2/qa/final-frames/waiting/01.png",
+      "bytes": 42249,
+      "sha256": "4deb313550f3958f357fef0ef1aa9b9c18a915826b71c2ab8aea6309f0749e8c",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "07_等待输入/透明逐帧/03.png",
+      "source_path": "production-v2/qa/final-frames/waiting/02.png",
+      "bytes": 41716,
+      "sha256": "4408010705871479d1e58ca70e16b2771b470cd5685c522de52b97ca6f074ba3",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "07_等待输入/透明逐帧/04.png",
+      "source_path": "production-v2/qa/final-frames/waiting/03.png",
+      "bytes": 41749,
+      "sha256": "d7d2f1c5cf7b11e2d5cdf98a08e4e2ff44ee0edea7de139a741accab2ae9a116",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "07_等待输入/透明逐帧/05.png",
+      "source_path": "production-v2/qa/final-frames/waiting/04.png",
+      "bytes": 41179,
+      "sha256": "03a5c5dc59aaa6e0e4fd049eb4e8ed51cb79e7fa95146272cfa17c9ec233c36c",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "07_等待输入/透明逐帧/06.png",
+      "source_path": "production-v2/qa/final-frames/waiting/05.png",
+      "bytes": 42361,
+      "sha256": "5162a09b98dea13c35f04f956b02d23c92ac00e9ee16f26b1a9cf2ae13fb2fb7",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "08_思考工作/透明逐帧/01.png",
+      "source_path": "production-v2/qa/final-frames/running/00.png",
+      "bytes": 41529,
+      "sha256": "f6eac3c31ca861050c6e2cd2b3db71b2c910efc1cc03acda545ad6b395e0b68a",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "08_思考工作/透明逐帧/02.png",
+      "source_path": "production-v2/qa/final-frames/running/01.png",
+      "bytes": 41609,
+      "sha256": "9f2bad7b73a5b55b29d94efe9275b28e42c0d960efba37e0aee1fa8daf15df07",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "08_思考工作/透明逐帧/03.png",
+      "source_path": "production-v2/qa/final-frames/running/02.png",
+      "bytes": 41452,
+      "sha256": "c258b3c6d25bae1aba4e53bd090f79ea9ade356046053d29237e1d15bdc98a6a",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "08_思考工作/透明逐帧/04.png",
+      "source_path": "production-v2/qa/final-frames/running/03.png",
+      "bytes": 41156,
+      "sha256": "60fc76427cbc1a0bae0eee86fb24f6c3c2c421a90230aa5885a8b35dc6ad9e78",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "08_思考工作/透明逐帧/05.png",
+      "source_path": "production-v2/qa/final-frames/running/04.png",
+      "bytes": 41618,
+      "sha256": "a3b25019f5910151e8a9ea7bb4852c466719e170207552fcd99654f8ed708a50",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "08_思考工作/透明逐帧/06.png",
+      "source_path": "production-v2/qa/final-frames/running/05.png",
+      "bytes": 40770,
+      "sha256": "17042d0e78abbe4f9bef2792dac17393f33ded8e4534e76a49b740e21f08efcc",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "09_检查/透明逐帧/01.png",
+      "source_path": "production-v2/qa/final-frames/review/00.png",
+      "bytes": 41683,
+      "sha256": "0ea33d10955c8a1808fd3b5dae27eb24f10c1a8079f32188b218108143d73244",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "09_检查/透明逐帧/02.png",
+      "source_path": "production-v2/qa/final-frames/review/01.png",
+      "bytes": 42122,
+      "sha256": "73ece498b8ea445011da3c155754ec4c0130b68ff4faaa95ac70d01820501fbf",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "09_检查/透明逐帧/03.png",
+      "source_path": "production-v2/qa/final-frames/review/02.png",
+      "bytes": 43305,
+      "sha256": "6d9b07fe12c71101066570e2cf20d1a9a8d6ac7fa210b245c40a6c52ba2acf65",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "09_检查/透明逐帧/04.png",
+      "source_path": "production-v2/qa/final-frames/review/03.png",
+      "bytes": 41773,
+      "sha256": "596c4e385b5b1dc00e5428c7d8e76215cb3d1f5b9610b4071240aacbdb487272",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "09_检查/透明逐帧/05.png",
+      "source_path": "production-v2/qa/final-frames/review/04.png",
+      "bytes": 42140,
+      "sha256": "8d162fd1d1de59ef715249740264811a52da90392f43a151d20b8aac70825ebd",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "09_检查/透明逐帧/06.png",
+      "source_path": "production-v2/qa/final-frames/review/05.png",
+      "bytes": 40959,
+      "sha256": "34a2d4e2183a93df39939a4be69e06c3e115095de5c1859cf1a91767a7dfe41c",
+      "size": [
+        192,
+        208
+      ]
+    },
+    {
+      "archive_path": "10_视线跟随_上至右下/透明逐帧/000度.png",
+      "source_path": "production-v2/final/spritesheet.webp",
+      "size": [
+        192,
+        208
+      ],
+      "sha256": "462d53f20c6f82e8d807a984b5208b8778f8d22b7ec58cf0f52dd00e26ab7d95",
+      "degrees": "000"
+    },
+    {
+      "archive_path": "10_视线跟随_上至右下/透明逐帧/022.5度.png",
+      "source_path": "production-v2/final/spritesheet.webp",
+      "size": [
+        192,
+        208
+      ],
+      "sha256": "4be3153c54e059e7b81aba4b78635c91f0afd30678ec625dc7625453d3a2aeb5",
+      "degrees": "022.5"
+    },
+    {
+      "archive_path": "10_视线跟随_上至右下/透明逐帧/045度.png",
+      "source_path": "production-v2/final/spritesheet.webp",
+      "size": [
+        192,
+        208
+      ],
+      "sha256": "33f2ea7a46b4808344db1a6dcd364aedc6370edfd79d610c734caa909c43df00",
+      "degrees": "045"
+    },
+    {
+      "archive_path": "10_视线跟随_上至右下/透明逐帧/067.5度.png",
+      "source_path": "production-v2/final/spritesheet.webp",
+      "size": [
+        192,
+        208
+      ],
+      "sha256": "14b1a026ad050dd0b146e11cd6cf3766c904e92dd98dd642d33e710a677d6833",
+      "degrees": "067.5"
+    },
+    {
+      "archive_path": "10_视线跟随_上至右下/透明逐帧/090度.png",
+      "source_path": "production-v2/final/spritesheet.webp",
+      "size": [
+        192,
+        208
+      ],
+      "sha256": "71471db0c9cfa78f01d1719df10a540417982eb6e01b1a4266f40d89deec7f59",
+      "degrees": "090"
+    },
+    {
+      "archive_path": "10_视线跟随_上至右下/透明逐帧/112.5度.png",
+      "source_path": "production-v2/final/spritesheet.webp",
+      "size": [
+        192,
+        208
+      ],
+      "sha256": "49217f9da73eec95075e15a3cbd0633ad358fcd98cc22f797034cc75668eae28",
+      "degrees": "112.5"
+    },
+    {
+      "archive_path": "10_视线跟随_上至右下/透明逐帧/135度.png",
+      "source_path": "production-v2/final/spritesheet.webp",
+      "size": [
+        192,
+        208
+      ],
+      "sha256": "3a3daa8d170795fba651ad990adcc0dc1a62a323efa08f5b13c7b2280d4dc25d",
+      "degrees": "135"
+    },
+    {
+      "archive_path": "10_视线跟随_上至右下/透明逐帧/157.5度.png",
+      "source_path": "production-v2/final/spritesheet.webp",
+      "size": [
+        192,
+        208
+      ],
+      "sha256": "2c6f87bee79c21c6c0523fdf8054b2deed73035ba292642959fbcaa92ba9ae52",
+      "degrees": "157.5"
+    },
+    {
+      "archive_path": "11_视线跟随_下至左上/透明逐帧/180度.png",
+      "source_path": "production-v2/final/spritesheet.webp",
+      "size": [
+        192,
+        208
+      ],
+      "sha256": "97997789a36edb1cf882b97ac18a7e4bf4cf9f6334216cd79d3e520e58218016",
+      "degrees": "180"
+    },
+    {
+      "archive_path": "11_视线跟随_下至左上/透明逐帧/202.5度.png",
+      "source_path": "production-v2/final/spritesheet.webp",
+      "size": [
+        192,
+        208
+      ],
+      "sha256": "c500084a79cc020c903b443b889b7924853842156e7429345d424bead4545dbb",
+      "degrees": "202.5"
+    },
+    {
+      "archive_path": "11_视线跟随_下至左上/透明逐帧/225度.png",
+      "source_path": "production-v2/final/spritesheet.webp",
+      "size": [
+        192,
+        208
+      ],
+      "sha256": "e3d7092b7f9a9672994e4c036a90934401b0754beaa112c87803a9e679589771",
+      "degrees": "225"
+    },
+    {
+      "archive_path": "11_视线跟随_下至左上/透明逐帧/247.5度.png",
+      "source_path": "production-v2/final/spritesheet.webp",
+      "size": [
+        192,
+        208
+      ],
+      "sha256": "3e34f0af08cbab68663c5aba13cebbe358a31ba0864eaa54131a461f42d7a415",
+      "degrees": "247.5"
+    },
+    {
+      "archive_path": "11_视线跟随_下至左上/透明逐帧/270度.png",
+      "source_path": "production-v2/final/spritesheet.webp",
+      "size": [
+        192,
+        208
+      ],
+      "sha256": "e815e5936237be9fc2bb7d679cbc3900bb8e78e770e0b9184abba62c6ae06cb6",
+      "degrees": "270"
+    },
+    {
+      "archive_path": "11_视线跟随_下至左上/透明逐帧/292.5度.png",
+      "source_path": "production-v2/final/spritesheet.webp",
+      "size": [
+        192,
+        208
+      ],
+      "sha256": "95fdcd9a591ff857b59372af9cff6ecfa57759c98816a22f4653edbdf237747f",
+      "degrees": "292.5"
+    },
+    {
+      "archive_path": "11_视线跟随_下至左上/透明逐帧/315度.png",
+      "source_path": "production-v2/final/spritesheet.webp",
+      "size": [
+        192,
+        208
+      ],
+      "sha256": "d3662891f38fcd0de0cb5afedcec43eea3ad928f264d7901cceb20548f0d3303",
+      "degrees": "315"
+    },
+    {
+      "archive_path": "11_视线跟随_下至左上/透明逐帧/337.5度.png",
+      "source_path": "production-v2/final/spritesheet.webp",
+      "size": [
+        192,
+        208
+      ],
+      "sha256": "7441b5a6a0d088ba4631ab029bb22dc8c89a19c0bbf3d50d4442caf6b6b73594",
+      "degrees": "337.5"
+    }
+  ],
+  "notes": "原始动作条按原文件字节保存；透明逐帧由最终安装版精灵图提取，未经缩放。",
+  "original_count": 22,
+  "transparent_frame_count": 73
+}
