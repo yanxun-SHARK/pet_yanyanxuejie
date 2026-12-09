@@ -1,8 +1,21 @@
-# 研研学姐 Pet
+# Codex 桌面宠物
 
-本项目是基于 [Linnea-seren](https://github.com/Linnea-seren) 的独立原创角色 **研研学姐** 制作的宠物动画二创。原角色与角色设定由 **Linnea-seren** 创作。
+这里收录「八十」的 Codex 桌宠安装包，以及「研研学姐」的动画素材。
 
-## 素材
+## 八十
+
+八十是一只戴红围巾、长着浅棕折耳的奶油白小狗。这个二维 Q 版桌宠依据八十的照片绘制，包含眨眼、小跑、挥爪、跳跃等 9 种动作和 16 个视线方向。
+
+![八十的跳跃循环](八十-Codex-Pet/jump-loop.gif)
+
+- [下载八十的 Codex 安装包](八十-Codex-Pet/八十-Codex-Pet.zip)
+- [查看透明精灵图](八十-Codex-Pet/bashi/spritesheet.webp) · [宠物配置](八十-Codex-Pet/bashi/pet.json)
+
+解压后将整个 `bashi` 文件夹复制到用户目录下的 `.codex/pets`，再在 Codex 的宠物设置中选择「八十」。安装包内含无损透明 WebP 精灵图，尺寸为 1536 × 2288，每帧 192 × 208，共 73 帧。
+
+## 研研学姐
+
+研研学姐的宠物动画是基于 [Linnea-seren](https://github.com/Linnea-seren) 的独立原创角色 **研研学姐** 制作的二创。原角色与角色设定由 **Linnea-seren** 创作。
 
 - [研研学姐-全部动作原图/](研研学姐-全部动作原图/) 收录角色参考、原始动作条和带透明背景的 PNG 逐帧素材。
 - [研研学姐-全部动作原图.zip](研研学姐-全部动作原图.zip) 包含同一套素材，可整包下载。
